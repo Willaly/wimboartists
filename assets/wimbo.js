@@ -14,7 +14,7 @@ const BUILD_DATE = '2026-12-02';
 const CONFIG = {
   DEMO_MODE: true,                 // affiche le catalogue d'exemple
   DEMO_NOTICE: true,               // mention discrète en pied de page
-  VERSION: '2.13.1',
+  VERSION: '2.13.2',
   SITE_URL: 'https://wimboartistes.com',
   CONTACT_EMAIL: 'contact@wimboartistes.com',   // communication
   HELLO_EMAIL: 'hello@wimboartistes.com',       // emails automatiques (mots de passe, notifications)
@@ -99,15 +99,37 @@ const GENRE_CATS = [
 ];
 /* Une image « standard » par genre (et non plus la photo d'un artiste au hasard) */
 const GENRE_PHOTO = {
-  'jazz': P.sax, 'jazz-manouche': P.guitarClose, 'swing': P.trumpet,
-  'pop': P.womanGuitarStage, 'rock': P.guitaristPurple, 'chanson-francaise': P.vintageMic, 'folk-acoustique': P.acousticPlay, 'reprises': P.bandIndoor,
-  'soul-rnb': P.womanSingerRed, 'funk': P.bandBlue, 'gospel': P.singerArms,
-  'zouk-kompa': P.crowdGold, 'gwoka': P.streetBand, 'reggae': P.concertCrowd,
-  'afrobeats': P.crowdOrange, 'kizomba-semba': P.redParty, 'morna': P.manAcoustic, 'fado': P.guitarsRoom,
-  'samba': P.partyOutdoor, 'bossa-nova': P.guitarOutdoor, 'pagode': P.friendsToast, 'choro': P.guitarPlay2,
-  'latino-salsa': P.dancers, 'cumbia': P.crowdYellow, 'merengue': P.confetti, 'bachata': P.club,
-  'electro-house': P.djDecks, 'lounge': P.dinnerParty,
-  'classique': P.violins, 'musique-du-monde': P.streetViolin
+/* Photos Unsplash (licence libre) choisies une par une pour chaque style, décembre 2026 */
+  'jazz': '1707944494732-e706d511456d',
+  'jazz-manouche': '1705848533113-05690a3241e0',
+  'swing': '1559189583-cd3b9a5f69c6',
+  'pop': '1608319917470-9d9179430f8d',
+  'rock': '1565035010268-a3816f98589a',
+  'chanson-francaise': '1675428405584-4fc8920ca384',
+  'folk-acoustique': '1599467556385-48b57868f038',
+  'reprises': '1632054553195-bfd7034fee25',
+  'soul-rnb': '1522863602463-afebb8886ab2',
+  'funk': '1474692295473-66ba4d54e0d3',
+  'gospel': '1593678820334-91d5f99be314',
+  'zouk-kompa': '1555489401-79c274997434',
+  'gwoka': '1551752480-6ecf175fcd51',
+  'reggae': '1662671541724-c8e874398ea8',
+  'afrobeats': '1761585501103-94949ce68281',
+  'kizomba-semba': '1575448913281-98e9e5d3f193',
+  'morna': '1608068071962-63140de5de69',
+  'fado': '1767000171517-5f0556f13735',
+  'samba': '1659700547307-6db624dc0cb4',
+  'bossa-nova': '1651346711179-717d96120eb8',
+  'pagode': '1774646060099-6067ac588abf',
+  'choro': '1598390024569-24ddee81aaa6',
+  'latino-salsa': '1739729036690-9b99948f6138',
+  'cumbia': '1715503485591-deae1d265f8b',
+  'merengue': '1760428299857-0357a5aa64b9',
+  'bachata': '1575448914662-72bf6428937b',
+  'electro-house': '1599423424751-54e0c1187a02',
+  'lounge': '1795255692090-4508ba60ca46',
+  'classique': '1465847899084-d164df4dedc6',
+  'musique-du-monde': '1646765495885-8a61595cb9cf'
 };
 const genreCat = k => GENRE_CATS.find(c => c.genres.includes(k));
 const genrePhoto = k => GENRE_PHOTO[k] || P.concertCrowd;
