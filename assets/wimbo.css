@@ -770,3 +770,8 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .cur-until span { font-size: 14px; color: var(--ink-2); white-space: nowrap; }
 .cur-until input { max-width: 200px; }
 button.link { background: none; padding: 0; font: inherit; font-weight: 600; cursor: pointer; border-width: 0 0 1.5px; border-style: solid; }
+
+/* v2.13.1 : genres par familles dans les filtres de recherche */
+.gcat { margin: 0 0 8px; }
+.gcat-h { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 10px 0 2px; }
+.gcat:first-child .gcat-h { margin-top: 0; }
