@@ -775,3 +775,22 @@ button.link { background: none; padding: 0; font: inherit; font-weight: 600; cur
 .gcat { margin: 0 0 8px; }
 .gcat-h { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 10px 0 2px; }
 .gcat:first-child .gcat-h { margin-top: 0; }
+
+/* ---------- v2.14 : suivi des devis, code d'arrivée, surprise ---------- */
+.qpill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; margin: 2px 0 10px; }
+.qpill .dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+.qpill-green { background: #E6F4EA; color: #1E7B3A; }
+.qpill-orange { background: #FFF1DE; color: #B4620A; }
+.qpill-red { background: #FDE5E8; color: #B10D3A; }
+.arrival-code { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 14px 16px; margin: 6px 0 12px; border-radius: 14px; background: var(--cream, #F7EDE2); }
+.arrival-code span { font-size: 13px; color: var(--ink-3); }
+.arrival-code strong { font-size: 32px; letter-spacing: 10px; color: var(--bordeaux); font-variant-numeric: tabular-nums; padding-left: 10px; }
+.arrival-code small { font-size: 12.5px; color: var(--ink-2); max-width: 420px; }
+.arrive { margin: 6px 0 10px; }
+.arrive label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+.arrive-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.arrive-row input { width: 120px; font-size: 20px; letter-spacing: 6px; text-align: center; font-variant-numeric: tabular-nums; }
+.arrive .hint { display: block; margin-top: 6px; }
+.surprise { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; margin: 6px 0 10px; border-left: 3px solid var(--bordeaux); background: rgba(177,13,58,.05); border-radius: 0 10px 10px 0; }
+.surprise-box { margin: -4px 0 12px; padding: 12px 14px; border-radius: 12px; background: rgba(177,13,58,.04); }
+.arrive .hint { font-size: 13px; line-height: 1.45; color: var(--ink-3); }
