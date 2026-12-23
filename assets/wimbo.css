@@ -794,3 +794,29 @@ button.link { background: none; padding: 0; font: inherit; font-weight: 600; cur
 .surprise { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; margin: 6px 0 10px; border-left: 3px solid var(--bordeaux); background: rgba(177,13,58,.05); border-radius: 0 10px 10px 0; }
 .surprise-box { margin: -4px 0 12px; padding: 12px 14px; border-radius: 12px; background: rgba(177,13,58,.04); }
 .arrive .hint { font-size: 13px; line-height: 1.45; color: var(--ink-3); }
+
+/* ---------- v2.15 : références, profil suspendu, messagerie, référencement ---------- */
+.ref-tag { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 6px; background: var(--cream, #F7EDE2); color: var(--ink-2); font-size: 12px; font-weight: 600; letter-spacing: .02em; vertical-align: middle; }
+.banner-suspended { display: grid; gap: 4px; padding: 16px 20px; margin-bottom: 22px; border-radius: 14px; background: #2B1A1F; color: #fff; border-left: 6px solid #B10D3A; }
+.banner-suspended strong { font-size: 18px; letter-spacing: .12em; color: #FF8A73; }
+.banner-suspended .small { opacity: .8; }
+.banner-st.rejected { background: #FDE5E8; color: #7A0A28; }
+.adm-contact { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-top: 10px; margin-top: 8px; border-top: 1px dashed var(--line, #EADBD0); }
+.adm-contact .small { color: var(--ink-3); margin-right: 8px; }
+.chat-box { max-height: 46vh; min-height: 140px; overflow-y: auto; padding: 12px; margin: 12px 0; border-radius: 14px; background: var(--cream, #F7EDE2); display: flex; flex-direction: column; gap: 10px; }
+.msg { max-width: 80%; align-self: flex-start; }
+.msg.mine { align-self: flex-end; text-align: right; }
+.msg-b { display: inline-block; padding: 9px 13px; border-radius: 14px 14px 14px 4px; background: #fff; text-align: left; font-size: 14.5px; line-height: 1.45; white-space: normal; word-break: break-word; }
+.msg.mine .msg-b { background: var(--bordeaux, #B10D3A); color: #fff; border-radius: 14px 14px 4px 14px; }
+.msg-m { font-size: 11.5px; color: var(--ink-3); margin-top: 3px; }
+.chat-form textarea { min-height: 80px; }
+.btn .cnt { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 4px; border-radius: 999px; background: var(--bordeaux, #B10D3A); color: #fff; font-size: 11px; line-height: 18px; }
+.seo-text { max-width: 760px; font-size: 17px; line-height: 1.65; }
+.seo-text p { margin: 0 0 16px; }
+.seo-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.seo-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 44px; }
+.seo-links strong { margin-right: 6px; }
+.foot-seo { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.1); font-size: 13.5px; }
+.foot-seo strong { opacity: .75; font-weight: 600; margin-right: 4px; }
+.foot-seo a { opacity: .85; }
+.foot-seo a:hover { opacity: 1; }
