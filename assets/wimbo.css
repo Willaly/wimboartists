@@ -820,3 +820,7 @@ button.link { background: none; padding: 0; font: inherit; font-weight: 600; cur
 .foot-seo strong { opacity: .75; font-weight: 600; margin-right: 4px; }
 .foot-seo a { opacity: .85; }
 .foot-seo a:hover { opacity: 1; }
+
+/* v2.17 : formule annuelle */
+.plan .pp-year { font-size: 14px; color: var(--ink-2); margin: -2px 0 8px; }
+.plan-req { display: grid; gap: 8px; }
